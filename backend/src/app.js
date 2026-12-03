@@ -1,4 +1,4 @@
-
+﻿
 import express from "express";
 import cors from "cors";
 import helmet from "helmet";
@@ -22,6 +22,7 @@ import env from "./config/env.js";
 import systemMonitoringMiddleware from "./middleware/systemMonitoringMiddleware.js";
 
 const app = express();
+app.set("trust proxy", 1);
 
 // Security middleware
 app.use(helmet());
