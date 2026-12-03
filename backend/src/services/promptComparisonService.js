@@ -96,7 +96,13 @@ Return ONLY valid JSON using exactly this structure:
 }
 
 Each score must be a number between 1 and 10.
-Each strengths and weaknesses field must contain concise strings.
+STRENGTHS AND WEAKNESSES RULES:
+
+- Each strengths array must contain between 1 and 6 concise strings.
+- Each weaknesses array may contain between 0 and 6 concise strings.
+- An empty weaknesses array is valid when no meaningful weaknesses exist.
+- Do not invent weaknesses just to fill the array.
+- Identify genuine weaknesses only when supported by the response.
 `;
 
     const evaluationInput = `
