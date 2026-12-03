@@ -1,0 +1,36 @@
+{
+  "name": "smarter-prompt-system-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run test:services && npm run test:http",
+    "test:services": "node test-prompt-library-service.js && node test-collection-service.js && node test-dashboard-service.js && node test-admin-service.js && node test-admin-account-management-service.js && node test-admin-overview-service.js && node test-admin-prompt-management-service.js",
+    "test:http": "node test-prompt-library-http.js && node test-collection-http.js && node test-dashboard-http.js && node test-admin-http.js && node test-admin-prompt-management-http.js",
+    "test:prompt-library": "node test-prompt-library-service.js && node test-prompt-library-http.js",
+    "test:collections": "node test-collection-service.js && node test-collection-http.js",
+    "test:dashboard": "node test-dashboard-service.js && node test-dashboard-http.js",
+    "test:admin": "node test-admin-service.js && node test-admin-account-management-service.js && node test-admin-overview-service.js && node test-admin-prompt-management-service.js && node test-admin-prompt-analytics-service.js && node test-admin-template-analytics-service.js && node test-admin-http.js && node test-admin-prompt-management-http.js && node test-admin-analytics-http.js",
+    "seed:admin": "node scripts/seedAdmin.js",
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "private": true,
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.1",
+    "zod": "^4.6.7"
+  },
+  "type": "module"
+}
