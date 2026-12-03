@@ -3,6 +3,13 @@
 
 An AI-powered prompt engineering platform designed to help users create, optimize, compare, manage, and reuse high-quality AI prompts.
 
+## Live Application
+
+- **Live Website:** https://smarter-prompt-system-pi.vercel.app
+- **GitHub Repository:** https://github.com/alisher612/smarter-prompt-system
+- **Backend API:** https://smarter-prompt-system-w0le.onrender.com/api/v1
+- **API Health Check:** https://smarter-prompt-system-w0le.onrender.com/api/v1/health
+
 ## Features
 
 - **AI Prompt Generation:** Generate structured prompts from user instructions.
@@ -19,6 +26,7 @@ An AI-powered prompt engineering platform designed to help users create, optimiz
 ## Technology Stack
 
 ### Frontend
+
 - Next.js
 - React
 - Tailwind CSS
@@ -28,6 +36,7 @@ An AI-powered prompt engineering platform designed to help users create, optimiz
 - Zod
 
 ### Backend
+
 - Node.js
 - Express.js
 - MongoDB
@@ -37,6 +46,7 @@ An AI-powered prompt engineering platform designed to help users create, optimiz
 - Zod
 
 ### AI Integration
+
 - Google Gemini API
 - Google GenAI SDK
 
@@ -71,14 +81,14 @@ Make sure you have installed:
 
 ## Installation and Setup
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd Smarter-Prompt-System
+git clone https://github.com/alisher612/smarter-prompt-system.git
+cd smarter-prompt-system
 ```
 
-### 2. Configure the backend
+### 2. Configure the Backend
 
 ```bash
 cd backend
@@ -91,7 +101,7 @@ Configure your MongoDB connection, JWT secret, Gemini API key, and administrator
 
 Start MongoDB before running the backend.
 
-### 3. Configure the frontend
+### 3. Configure the Frontend
 
 Open another terminal from the project root:
 
@@ -102,7 +112,9 @@ npm install
 
 Create `.env.local` using `.env.example` as a reference.
 
-### 4. Run the application
+Configure the backend API URL.
+
+### 4. Run the Application
 
 Start the backend:
 
@@ -118,7 +130,7 @@ cd frontend
 npm run dev
 ```
 
-Open:
+Open the application:
 
 http://localhost:3000
 
@@ -126,7 +138,7 @@ Backend API:
 
 http://localhost:5000/api/v1
 
-Health check:
+Health Check:
 
 http://localhost:5000/api/v1/health
 
@@ -164,6 +176,17 @@ http://localhost:5000/api/v1/health
 
 **Security:** Never commit `.env`, `.env.local`, API keys, JWT secrets, or administrator passwords.
 
+## Deployment
+
+The application is deployed using:
+
+- **Frontend:** Vercel
+- **Backend:** Render
+- **Database:** MongoDB Atlas
+- **AI Services:** Google Gemini API
+
 ## License
 
 This project is currently developed as an academic and portfolio project.
+```
+
